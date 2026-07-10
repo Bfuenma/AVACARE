@@ -1,0 +1,10 @@
+{
+  "Legal": ["I received a lease notice and need to prepare questions for a lawyer."],
+  "Health": ["I want to organize symptoms before my doctor appointment."],
+  "Auto": ["My car was rear ended and I need the insurance checklist."],
+  "Business": ["A customer complaint is escalating and I need a manager script."],
+  "Finance": ["Help me organize my monthly budget and debt payments."],
+  "Home": ["The water heater is leaking and I need safe first steps."],
+  "Family": ["I need to coordinate caregiving appointments for my parent."],
+  "Travel": ["My flight was cancelled and I need rebooking steps."]
+}
